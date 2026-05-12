@@ -11,7 +11,7 @@
 	},
 	"scripts": {
 		"build": "tsup",
-		"check": "tsc --noEmit",
+		"check:types": "tsc --noEmit",
 		"clean": "rm -rf dist",
 		"db:generate": "drizzle-kit generate",
 		"db:migrate": "drizzle-kit migrate",

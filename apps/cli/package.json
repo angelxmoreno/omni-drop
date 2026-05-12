@@ -9,7 +9,7 @@
 	"scripts": {
 		"dev": "bun run --watch src/index.ts",
 		"build": "tsup",
-		"check": "tsc --noEmit",
+		"check:types": "tsc --noEmit",
 		"clean": "rm -rf dist"
 	},
 	"dependencies": {

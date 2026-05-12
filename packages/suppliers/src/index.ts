@@ -1,1 +1,5 @@
-export type { SupplierAdapter, OrderItem, SupplierAdapterConfig } from "./types";
+export type {
+	OrderItem,
+	SupplierAdapter,
+	SupplierAdapterConfig,
+} from "./types";

@@ -1,2 +1,6 @@
-export type { SupplierProduct, SupplierOrderResult, CatalogProduct } from "./product";
+export type {
+	CatalogProduct,
+	SupplierOrderResult,
+	SupplierProduct,
+} from "./product";
 export type { SupplierConfig } from "./supplier";

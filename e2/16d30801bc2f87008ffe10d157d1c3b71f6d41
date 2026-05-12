@@ -1,0 +1,79 @@
+apps/catalog/package.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-28
+apps/catalog/vite.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 3,6-7
+apps/catalog/src/routes/index.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 4,8-9
+apps/catalog/tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-9
+packages/database/package.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-30
+tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-16
+packages/suppliers/tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-8
+apps/catalog/src/routes/__root.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-11
+apps/catalog/src/client.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 3,6-12
+apps/cli/tsup.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-11
+apps/catalog/src/router.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 5-7,10
+packages/shared-types/tsup.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-11
+apps/catalog/src/start.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 3
+packages/shared-types/package.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-21
+packages/suppliers/package.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-24
+apps/catalog/src/server.tsx
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-3,8
+apps/cli/src/index.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 5-29,32
+packages/suppliers/src/types.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 1-4,7-9,13-14,18-20
+packages/database/tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-8
+apps/cli/tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-8
+packages/shared-types/src/product.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-8,12-14,18-28
+packages/suppliers/src/index.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 1-5
+packages/shared-types/src/index.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 1-6
+packages/suppliers/tsup.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-11
+packages/database/drizzle.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-7
+packages/database/tsup.config.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 4-11
+apps/cli/package.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-25
+packages/shared-types/tsconfig.json
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-8
+packages/database/src/index.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 1
+packages/database/src/schema.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 1,4-16,20-31
+packages/shared-types/src/supplier.ts
+  s_13dabb8786bf61::t_7eda48fe37cccf 2-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.4",
+  "base_commit_sha": "e216d30801bc2f87008ffe10d157d1c3b71f6d41",
+  "prompts": {},
+  "sessions": {
+    "s_13dabb8786bf61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3c66067-c528-4500-b37b-24982c2e403c",
+        "model": "glm-5.1"
+      },
+      "human_author": "Angel S. Moreno <angelxmoreno@gmail.com>"
+    }
+  }
+}

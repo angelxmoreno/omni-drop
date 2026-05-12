@@ -8,3 +8,5 @@ dist
 .output
 .tanstack
 routeTree.gen.ts
+.lefthook/
+lefthook-local.yml

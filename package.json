@@ -16,11 +16,15 @@
 		"check:dupes": "fallow dupes",
 		"check:health": "fallow health",
 		"check:dead-code": "fallow dead-code",
+		"prepare": "lefthook install",
 		"clean": "turbo clean && rm -rf node_modules"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.4.15",
+		"@commitlint/cli": "^21.0.0",
+		"@commitlint/config-conventional": "^21.0.0",
 		"fallow": "^2.70.0",
+		"lefthook": "^2.1.6",
 		"turbo": "^2.5.0",
 		"typescript": "^5.8.0"
 	},

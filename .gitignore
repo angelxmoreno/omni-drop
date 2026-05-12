@@ -7,3 +7,4 @@ dist
 .next
 .output
 .tanstack
+routeTree.gen.ts

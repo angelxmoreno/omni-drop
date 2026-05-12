@@ -1,0 +1,35 @@
+bun.lock
+  ai_agent 8,201-216,449
+turbo.json
+  s_13dabb8786bf61::t_76601a2324b7dd 12
+package.json
+  s_13dabb8786bf61::t_09a4d4ba1788c9 12-13
+  s_13dabb8786bf61::t_871ebbf7fabd01 11
+  s_13dabb8786bf61::t_058beb04aed47c 23
+apps/catalog/package.json
+  s_13dabb8786bf61::t_0e8a9f9509f11e 10
+apps/cli/package.json
+  s_13dabb8786bf61::t_4b8a64e0402935 12
+packages/database/package.json
+  s_13dabb8786bf61::t_e21b3ce4b8d5ad 14
+packages/suppliers/package.json
+  s_13dabb8786bf61::t_d53bc7a73c8c2e 14
+packages/shared-types/package.json
+  s_13dabb8786bf61::t_bafc8ac5b64b20 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.4",
+  "base_commit_sha": "2d0d05d28af1520fcffb030a18741825a1c3bde6",
+  "prompts": {},
+  "sessions": {
+    "s_13dabb8786bf61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3c66067-c528-4500-b37b-24982c2e403c",
+        "model": "glm-5.1"
+      },
+      "human_author": "Angel S. Moreno <angelxmoreno@gmail.com>"
+    }
+  }
+}
